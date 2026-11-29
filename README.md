@@ -4,6 +4,8 @@ Goose bindings for raylib 6.0 and raymath, generated from their C headers.
 Uses the Gooseverse conventions: `raylib.goose`, namespace `raylib`, snake_case
 functions, `PascalCase` value types, native byte slices for text, and goose-doc.
 
+**[Usage guide](https://sstadick.github.io/gooseverse/goose-raylib/) · [API reference](https://sstadick.github.io/gooseverse/goose-raylib/api/)**
+
 See the [API reference](API.md) and the exact [coverage and omissions](COVERAGE.md).
 Colors, keys, enum values and flags retain raylib's uppercase names, such as
 `raylib::RAYWHITE`, `raylib::KEY_SPACE` and `raylib::FLAG_WINDOW_RESIZABLE`.
